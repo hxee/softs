@@ -1,12 +1,12 @@
 {
-    "version": "2.0.2",
+    "version": "2.1.1",
     "description": "智清移 · 知轻易 —— 看清空间占用，安全清理与无感搬家，全程备份可还原。一个使用符号链接迁移大型目录的 Windows 工具，快速将文件夹迁移到其他磁盘，解决C盘空间问题。还有垃圾清理功能",
     "homepage": "https://github.com/zhao-wuyan/directory-migration-tool",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhao-wuyan/ShiftSpaceTool/releases/download/v2.0.2/ShiftSpace-v2.0.2-lite.exe",
-            "hash": "67eaab7b212ceefc88688dfe19458645a6bad1d90f474ab8697870140f487c06"
+            "url": "https://github.com/zhao-wuyan/ShiftSpaceTool/releases/download/v2.1.1/ShiftSpace-v2.1.1-lite.exe",
+            "hash": "877b1c714c24acaaa959a0ca0f69d7432cb9c529f3983099e5b36817627e024d"
         }
     },
     "bin": "directory-migration-tool.exe",
